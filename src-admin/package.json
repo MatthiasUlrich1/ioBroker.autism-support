@@ -10,7 +10,7 @@
 		"@iobroker/build-tools": "^3.0.1",
 		"@iobroker/gui-components": "^10.4.4",
 		"@iobroker/json-config": "^10.1.17",
-		"@module-federation/runtime": "^2.9.3",
+		"@module-federation/runtime": "^2.9.7",
 		"@module-federation/vite": "^1.23.11",
 		"@mui/icons-material": "^9.5.0",
 		"@mui/material": "^9.2.0",
