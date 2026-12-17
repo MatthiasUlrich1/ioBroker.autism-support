@@ -7,7 +7,7 @@
         "@emotion/react": "^11.14.0",
         "@emotion/styled": "^11.14.1",
         "@iobroker/types-vis-2": "^2.20.17",
-        "@module-federation/vite": "^1.23.11",
+        "@module-federation/vite": "^1.26.0",
         "@mui/icons-material": "^6.5.0",
         "@mui/material": "^6.5.0",
         "@vitejs/plugin-react": "^6.2.1",
