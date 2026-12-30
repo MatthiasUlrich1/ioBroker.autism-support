@@ -117,7 +117,7 @@ Matthias Ulrich ([@MatthiasUlrich1](https://github.com/MatthiasUlrich1))
 
 ## License
 
-Copyright (c) 2026 Matthias Ulrich <MatthiasUlrich1@gmail.com>
+Copyright (c) 2026-2027 Matthias Ulrich <MatthiasUlrich1@gmail.com>
 
 ### This adapter
 
